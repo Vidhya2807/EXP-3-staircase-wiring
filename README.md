@@ -91,7 +91,7 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### B. Cross connection – simulation
 
-![IMAGE]()
+![IMAGE](https://github.com/Vidhya2807/EXP-3-staircase-wiring/blob/main/Screenshot%202026-12-02%20184220.png)
 
 
 **Figure 4:** Proteus simulation – cross connection
