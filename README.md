@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Vidhya E | **Reg. No.:** |26018074 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |02/12/2026 | **Batch / Section:** | 26ODJ084 |
 
 ---
 
@@ -57,10 +57,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF |OFF |ON|
+| 2 | OFF|ON |OFF|
+| 3 |ON|OFF |OFF |
+| 4 |ON | ON | ON |
 
 ## B. CROSS CONNECTION
 
@@ -76,10 +76,10 @@ To control the status of the given lamp by using two-way switches.
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |OFF|OFF |OFF|
+| 2 |OFF |ON |ON |
+| 3 |ON |OFF |ON |
+| 4 |ON |ON |OFF|
 
 ## SIMULATION USING PROTEUS
 
