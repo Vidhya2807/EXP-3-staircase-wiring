@@ -47,7 +47,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-![IMAGE]()
+![IMAGE](https://github.com/Vidhya2807/EXP-3-staircase-wiring/blob/main/Screenshot%202026-12-02%20184148.png)
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
