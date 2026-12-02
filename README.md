@@ -92,6 +92,8 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 ### B. Cross connection – simulation
 
 ![IMAGE]()
+
+
 **Figure 4:** Proteus simulation – cross connection
 
 ## RESULT
