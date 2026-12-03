@@ -65,7 +65,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-![IMAGE]()
+![IMAGE](https://github.com/Vidhya2807/EXP-3-staircase-wiring/blob/main/3rd%20sec%20circuit.jpeg)
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
