@@ -80,6 +80,7 @@ To control the status of the given lamp by using two-way switches.
 | 3 |ON |OFF |ON |
 | 4 |ON |ON |OFF|
 
+![image](https://github.com/Vidhya2807/EXP-3-staircase-wiring/blob/main/table2.jpeg)
 ## SIMULATION USING PROTEUS
 
 Build both the direct and cross connection circuits in Proteus using an AC source, two SPDT switches and a lamp. Run the simulation for each switch combination and paste screenshots showing the lamp ON and OFF states.
