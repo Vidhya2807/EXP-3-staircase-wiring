@@ -61,6 +61,7 @@ To control the status of the given lamp by using two-way switches.
 | 3 |ON|OFF |OFF |
 | 4 |ON | ON | ON |
 
+![image](https://github.com/Vidhya2807/EXP-3-staircase-wiring/blob/main/table1.jpeg)
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
